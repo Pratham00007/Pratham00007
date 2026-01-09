@@ -1,34 +1,125 @@
-<h1 align="center">Hi 👋, I'm Pratham</h1>
-<h3 align="center">A passionate software developer .</h3>
+<!-- HERO SECTION -->
+<div align="center">
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=pratham00007" alt="pratham00007" /></a> </p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Pratham%20Khetrapal&fontSize=42&fontAlignY=35&animation=fadeIn" />
 
-### GitHub Hacktoberfest Contribution Badges
+<h3>AI/ML Engineer • Software Engineer • Full-Stack Developer</h3>
 
-[![An image of @pratham00007's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/pratham00007)](https://holopin.io/@pratham00007)
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&lines=Building+AI+Powered+Products;Open+Source+Mentor+%40+GSSoC;Flutter+%7C+Firebase+%7C+Python;Turning+Ideas+Into+Scalable+Tech;Always+Learning+%26+Shipping" />
 
-- 💬 Ask me about **Python, Web or App development**
+<br><br>
 
-- 📫 How to reach me **pratham10600@gmail.com**
+<img src="https://komarev.com/ghpvc/?username=Pratham00007&label=Profile+Views&color=blueviolet&style=flat-square" />
 
-- 📄 Know about me [https://www.linkedin.com/in/pratham-khetrapal/](https://www.linkedin.com/in/pratham-khetrapal/)
+</div>
 
-- 🌐 Visit My Website : [https://pratham-portfolio-007.web.app/](https://pratham-portfolio-007.web.app/)
+---
+
+<!-- QUICK INTRO -->
+<div align="center">
+
+💡 **I build real-world AI + Web + App solutions**  
+⚡ Focused on **impact, scalability & clean engineering**  
+🚀 Open-source contributor & mentor  
+
+</div>
+
+---
 
 
+## 🏆 Open Source & Hacktoberfest
 
+<div align="center">
 
-![](https://komarev.com/ghpvc/?username=Pratham00007&label=PROFILE+VIEWS)
+<a href="https://holopin.io/@pratham00007">
+  <img src="https://holopin.me/pratham00007" />
+</a>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/pratham-khetrapal7" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="pratham-khetrapal" height="30" width="40" /></a>
+</div>
+
+---
+
+### 🛠️ TECH ARSENAL
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="100">
+<img src="https://skillicons.dev/icons?i=python&theme=dark" width="100"> 
+
+</div>
+
+<details open>
+<summary><b>🤖 AI/ML & Data Science</b></summary>
+<br>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv&theme=dark" />
+  <br>
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
 </p>
+</details>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+<details open>
+<summary><b>💻 Programming Languages</b></summary>
+<br>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,c,js&theme=dark" />
+</p>
+</details>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=pratham00007&show_icons=true&locale=en&layout=compact" alt="pratham00007" /></p>
+<details open>
+<summary><b>🌐 Web & Mobile Development</b></summary>
+<br>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,firebase,flutter,kotlin,mysql&theme=dark" />
+</p>
+</details>
+
+<details open>
+<summary><b>🎨 Design & Tools</b></summary>
+<br>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=figma,photoshop,git,github,vscode&theme=dark" />
+</p>
+</details>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://linkedin.com/in/pratham-khetrapal7">
+  <img src="https://img.shields.io/badge/LinkedIn-Pratham_Khetrapal-blue?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="mailto:pratham10600@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Contact_Me-red?style=for-the-badge&logo=gmail" />
+</a>
+
+<a href="https://pratham-portfolio-007.web.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge&logo=firefox" />
+</a>
+
+</div>
+
+---
+
+## 🔥 GitHub Activity Streak
+
+<div align="center">
+
+<img src="https://github-readme-stats-fast.vercel.app/api/streak?username=pratham00007&theme=tokyonight&hide_border=true" />
+
+</div>
 
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=pratham00007&" alt="pratham00007" /></p>
+---
+
+<!-- FOOTER -->
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" />
+
+</div>
