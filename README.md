@@ -114,6 +114,15 @@
 
 </div>
 
+## 🔥 LeetCode Statistics
+
+<div align="center">
+
+<![LeetCode Stats](https://leetcard.jacoblin.cool/Pratham10600?theme=dark&font=Karma)
+
+
+</div>
+
 
 ---
 
