@@ -90,7 +90,7 @@
 
 <div align="center">
 
-<a href="https://linkedin.com/in/pratham-khetrapal7">
+<a href="https://linkedin.com/in/pratham-khetrapal">
   <img src="https://img.shields.io/badge/LinkedIn-Pratham_Khetrapal-blue?style=for-the-badge&logo=linkedin" />
 </a>
 
